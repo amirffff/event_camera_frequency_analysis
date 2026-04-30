@@ -47,11 +47,11 @@ DELTA_T = 5e3
 # Estimation mode options
 MIN_FREQ = 10.0       # Minimum detected frequency (in Hz)
 MAX_FREQ = 150.0      # Maximum detected frequency (in Hz)
-FILTER_LENGTH = 2     # Number of successive periods to detect a vibration
+FILTER_LENGTH = 20     # Number of successive periods to detect a vibration
 MAX_PERIOD_DIFF = 1500  # Period stability threshold (in us) between two periods
 UPDATE_FREQ_HZ = 10  # Update frequency of the algorithm (in Hz)
 FREQ_PRECISION_HZ = 1.0  # Width of frequency bins in histogram (in Hz)
-MIN_PIXEL_COUNT = 25  # Minimum pixels to consider a frequency "real" (not noise)
+MIN_PIXEL_COUNT = 20  # Minimum pixels to consider a frequency "real" (not noise)
 
 # Clustering for bounding boxes (objects from freq_data)
 CLUSTER_THRESHOLD = 0          # Min frequency (Hz) to include pixel - 0 = any non-zero
